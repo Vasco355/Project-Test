@@ -3,7 +3,7 @@ import { useState } from 'react';
 import type { NavPageKey } from '../types/idea';
 import { ParallaxBanner } from './ParallaxBanner';
 
-const BANNER_IMAGE = '/src/assets/images/ideas_banner_bg_1797945761016.jpg';
+const BANNER_IMAGE = '/images/ideas-banner.svg';
 
 interface SectionPageProps {
   page: Exclude<NavPageKey, 'ideas'>;

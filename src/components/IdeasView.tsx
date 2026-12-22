@@ -12,7 +12,7 @@ import { IdeaModal } from './IdeaModal';
 import { Pagination } from './Pagination';
 import { ParallaxBanner } from './ParallaxBanner';
 
-const IDEAS_BANNER_IMAGE = '/src/assets/images/ideas_banner_bg_1797945761016.jpg';
+const IDEAS_BANNER_IMAGE = '/images/ideas-banner.svg';
 
 const DEFAULT_META: IdeasMeta = {
   current_page: 1,

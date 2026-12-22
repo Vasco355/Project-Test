@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" fill="none">
+  <defs>
+    <radialGradient id="vignette" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#5a5e63" />
+      <stop offset="62%" stop-color="#44474b" />
+      <stop offset="100%" stop-color="#2b2d30" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Base slate backdrop -->
+  <rect width="1600" height="640" fill="url(#vignette)" />
+  <rect width="1600" height="640" fill="url(#grid)" />
+
+  <!-- Subtle organic drafting lines across background -->
+  <g stroke="#1f2124" stroke-linecap="round" stroke-linejoin="round" opacity="0.78">
+    <!-- Top-left lightbulb & spark doodles -->
+    <g transform="translate(95 62)" stroke-width="2.2">
+      <path d="M36 92 C14 78 8 44 26 24 C44 4 76 10 86 34 C94 54 84 78 64 92 L60 112 L40 112 Z" />
+      <path d="M40 120 H60 M43 128 H57 M47 92 C47 78 40 72 44 64 C48 56 56 60 54 70 C52 78 53 84 53 92" />
+      <path d="M50 -6 V6 M12 10 L20 18 M92 10 L84 18 M-4 50 H8 M94 50 H106" />
+    </g>
+
+    <!-- Bottom-left flowchart boxes -->
+    <g transform="translate(60 360)" stroke-width="2">
+      <rect x="0" y="0" width="96" height="54" rx="4" />
+      <line x1="14" y1="20" x2="72" y2="20" />
+      <line x1="14" y1="34" x2="54" y2="34" />
+      <path d="M96 27 H144" stroke-dasharray="6 6" />
+      <polygon points="140,21 152,27 140,33" fill="#1f2124" />
+      <rect x="158" y="-12" width="108" height="74" rx="4" />
+      <circle cx="182" cy="14" r="9" />
+      <line x1="200" y1="14" x2="250" y2="14" />
+      <line x1="172" y1="36" x2="250" y2="36" />
+      <line x1="172" y1="48" x2="228" y2="48" />
+      <path d="M212 62 V108 H292" stroke-dasharray="5 5" />
+      <polygon points="288,102 300,108 288,114" fill="#1f2124" />
+    </g>
+
+    <!-- Group people icons bottom-left -->
+    <g transform="translate(105 495)" stroke-width="2.1">
+      <circle cx="18" cy="16" r="10" />
+      <path d="M4 54 C4 36 32 36 32 54" />
+      <circle cx="52" cy="12" r="11" />
+      <path d="M36 54 C36 32 68 32 68 54" />
+      <circle cx="88" cy="16" r="10" />
+      <path d="M74 54 C74 36 102 36 102 54" />
+    </g>
+
+    <!-- Isometric cube cluster left-mid -->
+    <g transform="translate(275 110)" stroke-width="1.9">
+      <polygon points="60,0 120,30 120,90 60,120 0,90 0,30" />
+      <path d="M0 30 L60 60 L120 30 M60 60 V120" />
+      <path d="M0 90 L60 60 L120 90" stroke-dasharray="4 5" opacity="0.55" />
+      <path d="M126 52 C175 28 215 48 242 96" stroke-dasharray="6 6" />
+      <path d="M232 92 L244 99 L245 84" />
+    </g>
+
+    <!-- Target bullseye & arrow left-center -->
+    <g transform="translate(465 215)" stroke-width="2">
+      <circle cx="72" cy="72" r="68" />
+      <circle cx="72" cy="72" r="46" />
+      <circle cx="72" cy="72" r="24" />
+      <circle cx="72" cy="72" r="6" fill="#1f2124" />
+      <line x1="72" y1="72" x2="150" y2="-6" stroke-width="2.4" />
+      <path d="M132 -6 H150 V12" />
+      <path d="M142 -12 L158 -16 L154 0" />
+      <line x1="-18" y1="72" x2="162" y2="72" stroke-dasharray="4 7" opacity="0.5" />
+      <line x1="72" y1="-18" x2="72" y2="162" stroke-dasharray="4 7" opacity="0.5" />
+    </g>
+
+    <!-- Paper plane top-center -->
+    <g transform="translate(650 62)" stroke-width="2.1">
+      <polygon points="0,38 118,0 74,78 52,46" />
+      <path d="M118 0 L52 46 L48 76 L63 59" />
+      <path d="M-24 52 C-70 72 -118 46 -152 82" stroke-dasharray="6 7" opacity="0.65" />
+    </g>
+
+    <!-- Overlapping Venn diagram right-of-center -->
+    <g transform="translate(960 72)" stroke-width="2">
+      <circle cx="52" cy="52" r="46" />
+      <circle cx="102" cy="52" r="46" />
+      <circle cx="77" cy="96" r="46" />
+      <path d="M150 52 C192 50 220 74 236 112" stroke-dasharray="5 6" opacity="0.7" />
+    </g>
+
+    <!-- Mobile wireframe mockup top-right -->
+    <g transform="translate(1245 48)" stroke-width="2">
+      <rect x="0" y="0" width="96" height="168" rx="12" />
+      <line x1="34" y1="14" x2="62" y2="14" />
+      <rect x="12" y="28" width="72" height="44" rx="3" />
+      <path d="M12 72 L38 46 L56 62 L68 50 L84 72" />
+      <line x1="12" y1="88" x2="80" y2="88" />
+      <line x1="12" y1="102" x2="68" y2="102" />
+      <line x1="12" y1="116" x2="74" y2="116" />
+      <rect x="12" y="130" width="32" height="22" rx="3" />
+      <rect x="52" y="130" width="32" height="22" rx="3" />
+    </g>
+
+    <!-- Browser wireframe bottom-right -->
+    <g transform="translate(1120 315)" stroke-width="2">
+      <rect x="0" y="0" width="210" height="136" rx="5" />
+      <line x1="0" y1="24" x2="210" y2="24" />
+      <circle cx="14" cy="12" r="3" />
+      <circle cx="26" cy="12" r="3" />
+      <circle cx="38" cy="12" r="3" />
+      <rect x="16" y="40" width="72" height="78" rx="3" />
+      <line x1="104" y1="46" x2="192" y2="46" />
+      <line x1="104" y1="62" x2="182" y2="62" />
+      <line x1="104" y1="78" x2="192" y2="78" />
+      <line x1="104" y1="94" x2="164" y2="94" />
+      <line x1="104" y1="110" x2="152" y2="110" />
+    </g>
+
+    <!-- Line chart & ruler bottom-center -->
+    <g transform="translate(690 420)" stroke-width="2">
+      <path d="M0 100 H260 M0 100 V0" />
+      <polyline points="12,86 58,64 96,76 146,38 194,48 242,16" />
+      <circle cx="58" cy="64" r="4" fill="#1f2124" />
+      <circle cx="96" cy="76" r="4" fill="#1f2124" />
+      <circle cx="146" cy="38" r="4" fill="#1f2124" />
+      <circle cx="194" cy="48" r="4" fill="#1f2124" />
+      <circle cx="242" cy="16" r="4" fill="#1f2124" />
+    </g>
+
+    <!-- Diagonal drafting ruler bottom-mid -->
+    <g transform="translate(415 470) rotate(-18)" stroke-width="1.8">
+      <rect x="0" y="0" width="210" height="34" rx="2" />
+      <path d="M20 0 V12 M40 0 V8 M60 0 V14 M80 0 V8 M100 0 V12 M120 0 V8 M140 0 V14 M160 0 V8 M180 0 V12" />
+    </g>
+
+    <!-- Far-right geometric gears/hexagon & arrows -->
+    <g transform="translate(1415 190)" stroke-width="2">
+      <polygon points="64,0 118,32 118,96 64,128 10,96 10,32" />
+      <circle cx="64" cy="64" r="24" />
+      <line x1="64" y1="0" x2="64" y2="40" stroke-dasharray="4 4" />
+      <line x1="64" y1="88" x2="64" y2="128" stroke-dasharray="4 4" />
+      <line x1="10" y1="64" x2="40" y2="64" stroke-dasharray="4 4" />
+      <line x1="88" y1="64" x2="118" y2="64" stroke-dasharray="4 4" />
+    </g>
+
+    <!-- Pie chart bottom-far-right -->
+    <g transform="translate(1395 430)" stroke-width="2">
+      <circle cx="54" cy="54" r="48" />
+      <path d="M54 54 L54 6 M54 54 L96 76 M54 54 L14 74" />
+      <path d="M62 12 A42 42 0 0 1 92 48" stroke-dasharray="4 4" />
+    </g>
+  </g>
+
+  <!-- Subtle light-chalk accent lines for depth -->
+  <g stroke="#d4d8dc" stroke-linecap="round" opacity="0.14" stroke-width="1.5">
+    <path d="M180 260 H400" stroke-dasharray="4 8" />
+    <path d="M1080 250 H1340" stroke-dasharray="4 8" />
+    <circle cx="790" cy="240" r="140" stroke-dasharray="6 10" />
+    <circle cx="340" cy="360" r="56" />
+    <path d="M1190 120 L1235 120 M1205 135 L1235 135" />
+    <path d="M540 125 C610 105 690 135 760 115" />
+  </g>
+</svg>
